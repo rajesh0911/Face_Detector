@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Result</title>
+    <style>
+        body {
+            font-family: Arial;
+            background: #111827;
+            color: white;
+            text-align: center;
+            margin-top: 100px;
+        }
+
+        .box {
+            background: #1f2937;
+            padding: 30px;
+            border-radius: 10px;
+            width: 350px;
+            margin: auto;
+        }
+
+        .result {
+            margin-top: 20px;
+            font-size: 18px;
+        }
+
+        a {
+            display: inline-block;
+            margin-top: 20px;
+            color: #22c55e;
+            text-decoration: none;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="box">
+    <h2>📊 Result</h2>
+
+    <p><b>File:</b> {{ filename }}</p>
+
+    <div class="result">
+        <p>✅ Authentic: {{ real }}%</p>
+        <p>❌ Fake: {{ fake }}%</p>
+    </div>
+
+    <a href="/">🔙 Upload Again</a>
+</div>
+
+</body>
+</html>
